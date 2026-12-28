@@ -343,3 +343,14 @@ main { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   .assembly-stage::before { transition: none; }
 }
+.install-guide {
+  max-width: 34rem;
+  margin: 1.5rem auto 0;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  text-align: left;
+  line-height: 1.6;
+}
+.install-guide summary { cursor: pointer; font-weight: 700; }
+.install-guide p { margin: .75rem 0 0; font-size: .95rem; }
